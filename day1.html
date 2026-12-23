@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ankitha Student Marks Memo</title>
+    <link rel="stylesheet" href="day2.css">
+</head>
+<body>
+<div class="memo">
+    <div class="header">
+        <h1>ANNAMACHARYA INSTITUTE OF TECHNOLOGY</h1>
+        <h3>DEPARTMENT OF ECE</h3>
+        <h2>STUDENT MARKS MEMO</h2>
+        <p class="sample">SAMPLE - NOT AN OFFICIAL MARKS MEMO</p>
+    </div>
+
+    <div class="details">
+        <p><b>Student Name:</b> T.Ankitha</p>
+        <p><b>Department:</b> Electronics and Communication Engineering</p>
+        <p><b>Roll Number:</b> DEMO-ECE-001</p>
+        <p><b>Academic Year:</b> 2026-2027</p>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>S.No</th>
+                <th>Subject Name</th>
+                <th>Max Marks</th>
+                <th>Marks</th>
+                <th>Result</th>
+            </tr>
+        </thead>
+        <tbody id="marksTable"></tbody>
+    </table>
+
+    <div class="summary">
+        <p>Total Marks: <span id="total"></span></p>
+        <p>Percentage: <span id="percentage"></span>%</p>
+        <h2 id="overall"></h2>
+    </div>
+
+    <button onclick="window.print()">Print Memo</button>
+</div>
+
+<script src="day3.js"></script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eaf0f8;
+    padding: 20px;
+}
+
+.memo {
+    max-width: 900px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border: 3px solid #244b78;
+    border-radius: 12px;
+}
+
+.header {
+    text-align: center;
+    color: #173d68;
+}
+
+.header h1 {
+    font-size: 25px;
+}
+
+.sample {
+    color: #b45309;
+    font-weight: bold;
+}
+
+.details {
+    margin: 30px 0;
+    line-height: 1.8;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #999;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background: #244b78;
+    color: white;
+}
+
+/* Failed subject full row red */
+.fail-row {
+    background: #ffcccc;
+    color: #b00000;
+    font-weight: bold;
+}
+
+.pass-row {
+    background: #e2f5e8;
+    color: #176b35;
+}
+
+.summary {
+    margin-top: 25px;
+    padding: 15px;
+    background: #edf3fa;
+    border-radius: 8px;
+}
+
+#overall.fail {
+    background: #ffcccc;
+    color: #b00000;
+    padding: 12px;
+    text-align: center;
+}
+
+#overall.pass {
+    background: #d8f5df;
+    color: #176b35;
+    padding: 12px;
+    text-align: center;
+}
+
+button {
+    background: #244b78;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+@media print {
+    button {
+        display: none;
+    }
+
+    body {
+        background: white;
+    }
+}
